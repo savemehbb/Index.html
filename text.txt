@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Christina Faye Inglett | Hub</title>
+    <style>
+        body {
+            background-color: #7b2cbf; /* Deep Y2K Purple */
+            color: #ff9e00;
+            font-family: 'Courier New', Courier, monospace;
+            text-align: center;
+            padding: 20px;
+        }
+        .container {
+            max-width: 500px;
+            margin: auto;
+            background: #240046;
+            border: 4px solid #ff00ea;
+            padding: 20px;
+            border-radius: 15px;
+        }
+        h1 { text-transform: uppercase; letter-spacing: 2px; }
+        .link-btn {
+            display: block;
+            background: #ff00ea;
+            color: white;
+            padding: 15px;
+            margin: 10px 0;
+            text-decoration: none;
+            font-weight: bold;
+            border: 2px solid #fff;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+        .link-btn:hover { background: #ff9e00; color: #240046; }
+        footer { margin-top: 20px; font-size: 0.8em; color: #aaa; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Welcome!</h1>
+    <p>Christina Faye Inglett</p>
+    
+    <a href="#" class="link-btn">My Resale Shop (Squishmallows & More)</a>
+    <a href="#" class="link-btn">Business Services (HTML/Editing)</a>
+    <a href="#" class="link-btn">Support My Work (Cash App/PayPal)</a>
+    
+    <footer>
+        <p>Disclaimer: Links may contain affiliate commissions.</p>
+        <p>Built with ❤️</p>
+    </footer>
+</div>
+
+</body>
+</html>
